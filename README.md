@@ -335,9 +335,13 @@
 
 [Backrooms in Babylon.js (Optional version - An infinitely generated wall) | Babylon.js Playground](https://playground.babylonjs.com/#I1LGV0)
 
-Тоже что и самый первый код с ковром только каждая текстура повёрнута в случайную сторону.
+Тоже что, и самый первый код с ковром только каждая текстура повёрнута в случайную сторону.
 
 [Backrooms in Babylon.js (Optional version - An endless carpet, but each texture is rotated in a random direction) | Babylon.js Playground](https://playground.babylonjs.com/#AKWLK5)
+
+Тоже что и первый код, только в каждом чанке все текстуры повёрнуты в одну в случайную сторону.
+
+[Backrooms in Babylon.js (Optional version - An endless carpet, but the textures in each chunk are randomly rotated) | Babylon.js Playground](https://playground.babylonjs.com/#I79SSR)
 
 ## Другие процедурные генераторы в бэкрумс
 
