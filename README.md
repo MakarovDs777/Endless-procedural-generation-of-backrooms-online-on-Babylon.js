@@ -1,4 +1,4 @@
-Наборы FPS игр бэкрумс в стиле свободного мира с бесконечной процедурной генерации включающий 172 кода(ов) каждый из которых созданные мной.
+Наборы FPS игр бэкрумс в стиле свободного мира с бесконечной процедурной генерации включающий 173 кода(ов) каждый из которых созданные мной.
 
 Тема создана на [Endless backrooms in Babylon.js! - Demos and projects - Babylon.js](https://forum.babylonjs.com/t/endless-backrooms-in-babylon-js/55544/45) но потом мой аккаунт удалили то чего я не ожидал, и теперь пришлось писать всё здесь.
 
@@ -334,6 +334,10 @@
 Тоже самое что и стена бесконечная только из ASCII символов картинку делающие.
 
 [Backrooms in Babylon.js (Optional version - An infinitely generated wall) | Babylon.js Playground](https://playground.babylonjs.com/#I1LGV0)
+
+Тоже что и самый первый код с ковром только каждая текстура повёрнута в случайную сторону.
+
+[Backrooms in Babylon.js (Optional version - An endless carpet, but each texture is rotated in a random direction) | Babylon.js Playground](https://playground.babylonjs.com/#AKWLK5)
 
 ## Другие процедурные генераторы в бэкрумс
 
