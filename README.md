@@ -1220,6 +1220,8 @@ Noclipping, иногда может привести вас сюда. Но он 
 
 [Backrooms in Babylon.js level The Broken colorful canyons of nets (Version 0) | Babylon.js Playground](https://playground.babylonjs.com/#CR10DZ)
 
+[Backrooms in Babylon.js level The Broken colorful canyons of nets (Version 1 - With a surface texture) | Babylon.js Playground](https://playground.babylonjs.com/#ZJD2OT)
+
 # Теории заговоров о бэкрумсе
 
 Оглавление:
